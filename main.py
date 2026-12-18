@@ -1,12 +1,11 @@
 
-# Maktab-sardori-saylovi-
 class Nomzod:
-    def init(self, ism):
+    def __init__(self, ism):
         self.ism = ism
         self.ovoz = 0
 
 class Saylov:
-    def init(self):
+    def __init__(self):
         self.nomzodlar = [Nomzod("Ali"), Nomzod("Vali")]
         self.saylovchilar = set()
 
